@@ -6,6 +6,7 @@
 import gauchaImage from "../assets/projects/gaucha.webp";
 import assistxImage from "../assets/projects/assistx.png";
 import streamingImage from "../assets/projects/PlataformaWhiteLabel.png";
+import numerologiaImage from "../assets/projects/CalculadoraNumerológica.png";
 import profilePhoto from "../assets/profile-photo.jpeg";
 
 export const profile = {
@@ -26,7 +27,7 @@ export const heroTags = [
   "React",
   "Node.js",
   "TypeScript",
-  "PostgreSQL",
+  "MySQL",
   "Flutter",
 ];
 
@@ -64,7 +65,7 @@ export const experience = [
 
 export const skills = {
   frontend: ["React", "TypeScript", "Tailwind CSS", "Next.js"],
-  backend: ["Node.js", "Express", "PostgreSQL", "MySQL"],
+  backend: ["Node.js", "Express", "MySQL"],
   tools: ["Git", "Vercel"],
 };
 
@@ -72,6 +73,16 @@ export const skills = {
 // cuando falta image, se usa color + ícono como bloque superior
 // inProgress: true muestra un badge "En curso" y usa el tono gris del bloque
 export const projects = [
+  {
+    name: "Calculadora Numerológica",
+    description:
+      "Calculadora privada de numerología pitagórica para una consultora: a partir del nombre y la fecha de nacimiento calcula el año personal, los cuatrimestres y las frecuencias mensuales. Acceso protegido con clave y backend serverless.",
+    stack: ["JavaScript", "Node.js", "Tailwind CSS", "Vercel"],
+    color: "pink",
+    image: numerologiaImage,
+    repoUrl: "",
+    demoUrl: "",
+  },
   {
     name: "Plataforma de Streaming White Label (Multi-Tenant)",
     description:
