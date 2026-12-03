@@ -58,7 +58,18 @@ export default function Projects() {
                 <div className="flex flex-1 flex-col p-6">
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="font-display text-lg font-semibold text-text-primary">
-                      {project.name}
+                      {project.url ? (
+                        <a
+                          href={project.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="transition-colors hover:text-accent-light"
+                        >
+                          {project.name}
+                        </a>
+                      ) : (
+                        project.name
+                      )}
                     </h3>
                     {project.inProgress && (
                       <span className="rounded-full bg-border-subtle/40 px-2.5 py-0.5 text-xs font-medium text-text-secondary">

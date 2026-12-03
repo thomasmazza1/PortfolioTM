@@ -71,6 +71,7 @@ export const skills = {
 
 // color: "accent" | "gold" | "pink" | "teal" | "gray" — define el bloque superior de la card
 // cuando falta image, se usa color + ícono como bloque superior
+// url: si está, el título de la card es un link a esa dirección
 // inProgress: true muestra un badge "En curso" y usa el tono gris del bloque
 export const projects = [
   {
@@ -80,6 +81,7 @@ export const projects = [
     stack: ["JavaScript", "Node.js", "Tailwind CSS", "Vercel"],
     color: "pink",
     image: numerologiaImage,
+    url: "https://calculadora-numerologica-xi.vercel.app/",
     repoUrl: "",
     demoUrl: "",
   },
@@ -110,7 +112,6 @@ export const projects = [
     stack: ["Stack a definir"],
     color: "gray",
     image: gauchaImage,
-    inProgress: true,
     repoUrl: "",
     demoUrl: "",
   },
