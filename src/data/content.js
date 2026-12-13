@@ -7,7 +7,7 @@ import gauchaImage from "../assets/projects/gaucha.webp";
 import assistxImage from "../assets/projects/assistx.png";
 import streamingImage from "../assets/projects/PlataformaWhiteLabel.png";
 import numerologiaImage from "../assets/projects/CalculadoraNumerológica.png";
-import profilePhoto from "../assets/profile-photo.jpeg";
+import profilePhoto from "../assets/fotodeperfil.png";
 
 export const profile = {
   name: "Thomas",
